@@ -1,0 +1,14 @@
+region                      = "us-east-1"
+org_id                      = "o-abc123def4"
+trail_name                  = "org-baseline-trail"
+log_retention_days          = 365
+snapshot_retention_days     = 2555
+kms_deletion_window_days    = 30
+allowed_regions             = ["us-east-1", "us-west-2"]
+enable_scp_attachment       = false
+
+tags = {
+  ManagedBy   = "terraform"
+  Environment = "shared"
+  CostCenter  = "platform"
+}
